@@ -4,7 +4,7 @@
 本声明依据 GNU General Public License v2 第 3(b) 条 / v3 第 6 条提供。
 
 **发行方**：Yuting OS Lite 项目发布者
-**获取网址**：https://github.com/yaozjcode/yuting-os-lite（独立仓库，与标准版分开维护）
+**获取网址**：https://github.com/yaozjcode/yuting-os-lite（主仓库）｜https://gitee.com/yaozjcode/yuting-os-lite（镜像仓库，与标准版分开维护）
 **声明有效期**：自发行之日起至少三年内有效
 **适用产品**：Yuting OS Lite 1.0.3（屿汀操作系统 Lite 版，i386 / amd64 双架构）
 **发行日期**：2026-12-12
